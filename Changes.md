@@ -1,11 +1,15 @@
 # Change Log
 
-## Unreleased
+## [0.3.0] - 2026-12-23
 
 ### Added
 
 - Add a sourced Linktree comparison covering feature gaps, self-hosting,
   template/source control, and local automation advantages.
+
+### Fixed
+
+- More responsive design on tablets and mobiles.
 
 ## [0.2.0] - 2026-11-27
 
